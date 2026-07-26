@@ -1,0 +1,43 @@
+body{
+    font-family: sans-serif;
+}
+
+.delete-btn{
+    margin-left: 20px;
+    border: 1px solid red;
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    height: 28px;
+    width: 60px;
+}
+
+.back-btn{
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    padding: 5px;
+    border-radius: 10px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    width: 50px;
+    color: black;
+}
+
+.save-btn{
+    border: 1px solid rgb(26, 120, 40);
+    margin-left: 5px;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(26, 120, 40);
+    padding: 5px;
+    border-radius: 10px;
+    height: 30px;
+    width: 60px;
+    cursor: pointer;
+}

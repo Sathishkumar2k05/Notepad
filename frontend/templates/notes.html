@@ -1,0 +1,26 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/notes.css' %}">
+</head>
+<body>
+    <h1 class="title">All notes</h1>
+    <p class="semi-title">your note your way</p>
+    <hr>
+    <div class="notes-container">
+        {% for note in notes %}
+            <div>
+                <a class="noteUpdate" href="{% url 'note_update' note.id %}">{{note.description}}</a><br>
+                <center><h4 class="noteTitle">{{note.title}}</h4></center>
+            </div>
+            
+        {% endfor %}
+    </div>
+    <a class="addSymbol" href="{% url 'note_add' %}">+</a>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/notes_add.css' %}">
+</head>
+<body>
+    <a class="back-btn" href="{% url 'note_list' %}">←</a>
+    <form id="save-form" action="" method="POST">
+        {% csrf_token %}
+        {{note_form.as_p}}
+    </form>
+    <button class="save-btn" form="save-form" type="submit">Save</button>
+    {% if note %}
+    <a class="delete-btn" href="{% url 'note_delete' note.id %}">Delete</a>
+    {% endif %}
+</body>
+</html>
